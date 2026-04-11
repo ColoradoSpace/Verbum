@@ -17,6 +17,7 @@ Although the lists below cover the majority of affixes as they relate to thier c
 |**Suffix**|**Meaning**|**Example**|
 |-acy|State of|Privacy - **santośē**|
 |-al|Act/Process of|Refusal - **rōsinośē**|
+|-ure|Result|Procedure - **rēganśē**|
 |-ance/ence|Quality of|Rarely used as Noun Conceptual Morphemes generally create words with the -ance/ence suffix|
 |-dom|Place/Sate of Being|Kingdom - **vaklanśē**|
 |-ism|Belief|Magnetism - **lōtēmśē**|
