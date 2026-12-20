@@ -23,7 +23,8 @@ Words within () mean that the Verbum word can take on double meanings as referen
 |Either / Neither|**jājo / jānojo**|
 |For / Against|**et / eto**|
 |From / To|**ēz / ēzo**|
-|If / Else|**ol / olo**|
+|If / Else / Unless|**ol / olo / olo** (alt **olno**)|
+|Of|**ōl**|
 |Nor (use Neither)|-|
 |Via (by way) / Per|**ed / edo**|
 |Since|**oz**|
@@ -31,10 +32,13 @@ Words within () mean that the Verbum word can take on double meanings as referen
 |Than (Rather)|**en**|
 |Though|**ēr**|
 |Even / Until|**ōn / ōno**|
-|While / Versus|**or / ōro**|
+|While / Versus|**ōr / ōro**|
 |Hello (Hi) / Bye|**ūl / ūlo**|
 |Whether (If Even)|**olōn**|
 
 ### Syntax
 
 Conjunctions and Preposition follow the same sentence structure rules as English and appear before subjects, objects and verbs.
+
+
+> **Note:** Standalone locative/motion words (**tājo** _to_, **tōjo** _in/inside_, **tojo** _on_, **tījo** _at/by_, **tūjo** _below/under_, **jotū** _behind_, **jotē** _beside_, **jotō** _between_, **joto** _out/outside_) are classified as **Conj-Prep** and also function adverbially. **If** and **Unless** always begin the sentence.
