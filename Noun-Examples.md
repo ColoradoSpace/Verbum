@@ -43,8 +43,9 @@ To better understand how these modifiers impact a noun, we will use the noun mo 
 |8|**ke**|
 |9|**ku**|
 |10|**sēkō**|
-|12|**sēkū**|
-|Teens (20, 30, 40)|-**pū**|
+|12|**sēkū** (alt **sēkō:kā**)|
+|13–19|**sēkō:kē .. sēkō:ku**|
+|Tens (20, 30, 40...)|-**pū**|
 |Hundreds|-**pē**|
 |Thousands|-**po**|
 |Millions|-**pā**|
@@ -96,8 +97,8 @@ To better understand how these modifiers impact a noun, we will use the noun mo 
 |||
 |--- |--- |
 |**English**|**Verbum**|
-|4:25PM (16:25)|**kūpū:kāpū:kō**|
-|6 o’clock (6 hour)|**kū vēdē**|
+|4:25PM (16:25)|**sēkō:kū : kāpū:kō**|
+|6 o'clock (6 hour)|**kū vēdē**|
 |last or past tense) Week (“last week”)|**nēdēka**|
 |(future) Month (“next month”)|**dēvāstōnnē**|
 
@@ -112,7 +113,7 @@ To better understand how these modifiers impact a noun, we will use the noun mo 
 |Thursday|**dēkī**|
 |Friday|**dēkō**|
 |Saturday|**dēkū**|
-|Sunday ("Seventh Day")|**kādē**|
+|Sunday ("Seventh Day")|**kadē**|
 
 ### Calendar Months
 
@@ -134,7 +135,7 @@ To better understand how these modifiers impact a noun, we will use the noun mo 
 
 ## Colors (rī:yē:bū)
 
-Colors are named after the 3 base colors _Red_ (rī), _Blue_ (bū) and _Lime_ (yē) – _Green_ is a variation of Lime.  Color naming is based on the standard RGB color table from 0-255 being divided into 8th. The color name itself means 255 and when by itself means the other colors are 0. So **rī** means _Red_ 255, _Lime_ 0, _Blue_ 0. But **rī:bū** means _Red_ 255, _Lime_ 0, _Blue_ 255 or _Magenta_. Along with the base colors are _White_ (**wō**) and _Black_ (**nī**). They combine to make _Gray_ (**wō:nī**).  All other colors are combined with the numerical reference of an 8th to the color in the RGB Order.  Since no color listing is consider 0 and the color by itself is considered to be 255, the numbers **ko** through **ka** (1-7) represent the other fractional number of the RGB space (**ko**-32, **kā**-64, **kē**-96, **kī**-128, **kō**-160, **kū**-192, **ka**-224). So, for example, the color _Orange_ is composed of R-255,G-160,B-0. Therefore, in **Verbum** _Orange_ would be **rī:kōyē**.
+Colors are named after the 3 base colors _Red_ (rī), _Blue_ (bū) and _Lime_ (yē) – _Green_ is a variation of Lime.  Color naming is based on the standard RGB color table from 0-255 being divided into 8th. The color name itself means 255 and when by itself means the other colors are 0. So **rī** means _Red_ 255, _Lime_ 0, _Blue_ 0. But **rī:bū** means _Red_ 255, _Lime_ 0, _Blue_ 255 or _Magenta_. Along with the base colors are _White_ (**wō**) and _Black_ (**nī**). They combine to make _Gray_ (**wō:nī**).  All other colors are combined with the numerical reference of an 8th to the color in the RGB Order.  Since no color listing is consider 0 and the color by itself is considered to be 255, the numbers **ko** through **ka** (1-7) represent the other fractional number of the RGB space (**ko**-32, **kā**-64, **kē**-96, **kī**-128, **kō**-160, **kū**-192, **ka**-224). So, for example, the color _Orange_ is composed of R-255, L-160, B-0. Therefore, in **Verbum** _Orange_ would be **rī:kōyē**.
 
 ### Base Colors
 
@@ -172,16 +173,16 @@ Colors are named after the 3 base colors _Red_ (rī), _Blue_ (bū) and _Lime_ (y
 |**karī:kayē:bū**|Lavender|(224,224,255)|
 |**kīrī:yē**|Chartreuse|(128,255,0)|
 |**yē:kībū**|Spring Green|(0,255,128)|
-|**kīrī:kīyē**|Olive|128,128,0)|
+|**kīrī:kīyē**|Olive|(128,128,0)|
 |**kīyē:kībū**|Teal|(0,128,128)|
 |**kārī:kayē:kabū**|Turquoise|(64,224,224)|
 |**kīrī:yē:kabū**|Aquamarine|(128,255,224)|
 |**kībū**|Navy|(0,0,128)|
-|**kōrī:kāyē:kābū**|Brown|160,64,64)|
+|**kōrī:kāyē:kābū**|Brown|(160,64,64)|
 |**karī:kūyē:kībū**|Tan|(224,192,128)|
-|**kīrī**|Maroon|(0,128,0)|
-|**karī:kayē:kabū**|Smoke|(224,224,224)|
+|**kīrī**|Maroon|(128,0,0)|
+|**kawō:konī**|Smoke|(224,224,224) [7/8 white, 1/8 black]|
 |**rī:yē:kabū**|Beige|(255,255,224)|
-|**kūrī:kūyē:kūbū**|Silver|(192,192,192)|
-|**kērī:kēyē:kēbū**|Slate|(96,96,96)|
+|**kūwō:kānī**|Silver|(192,192,192) [6/8 white, 2/8 black]|
+|**kēwō:kōnī**|Slate|(96,96,96) [3/8 white, 5/8 black]|
 
