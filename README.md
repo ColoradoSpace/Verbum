@@ -11,9 +11,9 @@ As a Oligosynthetic Language, **Verbum** uses a set of modifying morphemes to cr
 
 ## Resources
 
-[Verbum Dictionary]([https://drive.google.com/drive/folders/1rYsh85ZODN0KMI7DNdXXfqautEqmybnd?ths=true])
+[Verbum Dictionary](https://drive.google.com/drive/folders/1rYsh85ZODN0KMI7DNdXXfqautEqmybnd?ths=true)
 
-[Verbum Grammar with Exercises and Graded Sentences]([https://drive.google.com/drive/folders/1rYsh85ZODN0KMI7DNdXXfqautEqmybnd?ths=true])
+[Verbum Grammar with Exercises and Graded Sentences](https://drive.google.com/drive/folders/1rYsh85ZODN0KMI7DNdXXfqautEqmybnd?ths=true)
 
 [Language Exmples with Audio](Language-Examples.md)
 
