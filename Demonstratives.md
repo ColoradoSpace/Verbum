@@ -1,51 +1,45 @@
 # Demonstratives
 
-Related to Pronouns are the Demonstratives.&nbsp; But again, we have to introduce more morphemes to the List. We mentioned earlier that because of the VSO order of **Verbum** we have a Question morpheme (**mō**-).&nbsp; You will see how it is used to create question related words.
+Related to Pronouns are the Demonstratives. Because of the VSO order of **Verbum**, Interrogative Demonstratives incorporate the Question morpheme (**mō-**), implying the sentence is a question without adding **mō-** to the verb (exception: **mōmō** _why_).
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**Interrogative**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|which|who|what|when|how|
-|Verbum|mōsē|mōmo|mōjō|mōdē|mōrā|
+| **Interrogative** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** | **Reason** |
+|---|---|---|---|---|---|---|---|
+| English | which | who | what | when | how | where | why |
+| Verbum | **mōsē** | **mōmo** | **mōjo** | **mōdē** | **mōrā** | **mōnā** | **mōmō** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**THIS**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|this / these|this|this|now|-|
-|Verbum|us /sē'ūs|ūs|ūs|ūsdē|-|
+| **THIS** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | this / these | this | this | now | - | here |
+| Verbum | **ūs** / **sē'ūs** | **ūs** | **ūs** | **ūsdēz** | - | **ūsnā** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**THAT**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|that / those|that|that|then|-|
-|Verbum|ūm / sē'ūm|ūm|ūm|ūmdē|-|
+| **THAT** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | that / those | that | that | then | - | there |
+| Verbum | **ūso** / **sē'ūso** | **ūso** | **ūso** | **ūsodē** | - | **ūsonā** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**SOME**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|some|someone|something|someday|somehow|
-|Verbum|jē|jēko|jējo|jēdē|jērā|
+| **SOME** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | some | someone | something | someday | somehow | someplace |
+| Verbum | **jē** | **jēko** | **jējo** | **jēdē** | **jērā** | **jēnā** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**NONE**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|none|no one|nothing|no time|no way|
-|Verbum|jī|jīko|jījo|jīdē|jīrā|
+| **NONE** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | none | no one | nothing | no time | no way | nowhere |
+| Verbum | **jī** | **jīko** | **jījo** | **jīdē** | **jīrā** | **jīnā** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**EVERY**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|every|everyone|everything|everyday|every way|
-|Verbum|je|jeko|jejo|jedē|jerā|
+| **EVERY** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | every | everyone | everything | everyday | every way | everywhere |
+| Verbum | **je** | **jeko** | **jejo** | **jedē** | **jerā** | **jenā** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**EACH**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|each|each one|either|each day|each way|
-|Verbum|jā|jāko|jājo|jādē|jārā|
+| **EACH** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | each | each one | either | each day | each way | each place |
+| Verbum | **jā** | **jāko** | **jājo** | **jādē** | **jārā** | **jānā** |
 
-|||||||
-|--- |--- |--- |--- |--- |--- |
-|**ANY**|**Adjective**|**Animate**|**Inanimate**|**Time**|**Process**|
-|English|any|any one|any thing|any day|any way|
-|Verbum|jō|jōko|jōjo|jōdē|jōrā|
+| **ANY** | **Adjective** | **Animate** | **Inanimate** | **Time** | **Process** | **Place** |
+|---|---|---|---|---|---|---|
+| English | any | anyone | anything | any day | any way | anyplace |
+| Verbum | **jō** | **jōko** | **jōjo** | **jōdē** | **jōrā** | **jōnā** |
+
+> **Note:** **Today** = **ūsdē** (Noun); **Now** = **ūsdēz** (Adverb/Time). Non-question demonstratives do NOT contain **mō-** (e.g., **jēnā**, **jenā**, **jējo**).
