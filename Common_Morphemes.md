@@ -10,7 +10,7 @@ It should be noted that morphemes are listed as Interior or Exterior. Interior m
 |--- |--- |--- |
 |Name|Morpheme|Example|
 |Not|no-|**nolan** (not see) **nojo** (no/not)|
-|Opposite|-[n]o|**lano** (Overlook)|
+|Opposite|-[n]o|**lano** (Overlook), **jūno** (You) — **-no** allowed after consonants too|
 |Action (-ing)|-sē|**dimsē** (Sailing)|
 |Plural|sē-|**sēgil** (walks)|
 |Singular|sī-|**sīyūmo** (Individual)|
@@ -34,8 +34,9 @@ It should be noted that morphemes are listed as Interior or Exterior. Interior m
 |--- |--- |--- |
 |Name|Morpheme|Example|
 |Proper Noun|gū-|**gūstāsē** (Stacy)|
-|Possessive - Subject|mē-|**mēlōrōkumo** (Their Pencil)|
-|Possessive - Speaker|-mē|**lōrōkumomē** (My Pencil)|
+|Possessive|mē-|**mēlōrōkumo** (Their Pencil)|
+|Noun Qualifier|gō-|**gōrēsad** (Notification)|
+|Person Qualifier|sō- / -sō|**sōrāgān** (Manager)|
 |Previous State|vū-|**vūdē** (Morning)|
 |Future State|vu-|**vudē** (Afternoon)|
 |Study Of|gī-|**gīblōs** (Ecology)|
