@@ -4,7 +4,7 @@ As mentioned, **Verbum** is constructed in strategic ways to allow for greater u
 
 ## Phonology
 
-The Phonology of verbs is [CVC( - w, r, y, s, h, j, v, z)]. This is true for all verbs. &nbsp;The restriction on phonology for the first consonant is shown in the table. The primary verbs and verb groups are as follows:
+The Phonology of verbs is [CVC (minus w, r, y, s, h, j, v, z as an end consonant)]. This is true for all verbs. &nbsp;The restriction on phonology for the first consonant is shown in the table. The primary verbs and verb groups are as follows:
 
 ||||
 |--- |--- |--- |
@@ -22,7 +22,7 @@ The Phonology of verbs is [CVC( - w, r, y, s, h, j, v, z)]. This is true for all
 |Make|pan|'m' is reserved so 'p' for Produce|
 |Use|van|last consonant available is 'v'|
 
-Using a 3-letter limit for Verbs might seem limiting, but verbs use a series of derivative morphemes so the number of actual verbs that can be created within a verb group can reach the thousands. For example: using the verb _to SEE_ (**lan**), if we add the verb derivative variation morpheme for _‘physical action’_, **rō**- (**rōlan**) we get the verb _to Look_.
+Using a 3-letter limit for Verbs might seem limiting, but verbs use a series of derivative morphemes so the number of actual verbs that can be created within a verb group can reach the thousands. For example: using the verb _to SEE_ (**lan**), if we add the verb derivative variation morpheme for _'physical action'_, **rō**- (**rōlan**) we get the verb _to Look_.
   
 ## Conjugation
 
@@ -80,7 +80,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ||
 |--- |
-|**PRESENT PROGRESSIVE (-nō) lannō**|
+|**PRESENT PROGRESSIVE (-sē) lansē**|
 |I am Seeing|
 |You are Seeing|
 |He/She/It is Seeing|
@@ -90,7 +90,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ||
 |--- |
-|**PAST PROGRESSIVE (nē- -nō) nēlannō**|
+|**PAST PROGRESSIVE (nē- -sē) nēlansē**|
 |I was Seeing|
 |You were Seeing|
 |He/She/It was Seeing|
@@ -100,7 +100,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ||
 |--- |
-|**FUTURE PROGRESSIVE (-nēnō) lannēnō**|
+|**FUTURE PROGRESSIVE (-nē-sē / -nēsē) lannēsē**|
 |I will be Seeing|
 |You will be Seeing|
 |He/She/It will be Seeing|
@@ -110,7 +110,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ||
 |--- |
-|**PRESENT PERFECT PROGRESSIVE (nō- -nō) nōlannō**|
+|**PRESENT PERFECT PROGRESSIVE (nō- -sē) nōlansē**|
 |I have been Seeing|
 |You have been Seeing|
 |He/She/It has been Seeing|
@@ -120,7 +120,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ||
 |--- |
-|**PAST PERFECT PROGRESSIVE (nōnē- -nō) nōnēlannō**|
+|**PAST PERFECT PROGRESSIVE (nōnē- -sē) nōnēlansē**|
 |I had been Seeing|
 |You had been Seeing|
 |He/She/It had been Seeing|
@@ -130,7 +130,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ||
 |--- |
-|**FUTURE PERFECT PROGRESSIVE (nō- -nēnō) nōlannēnō**|
+|**FUTURE PERFECT PROGRESSIVE (nō- -nēsē) nōlannēsē**|
 |I will have been Seeing|
 |You will have been Seeing|
 |He/She/It will have been Seeing|
@@ -157,6 +157,16 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 |We will still be Seeing|
 |You will still be Seeing|
 |They will still be Seeing|
+
+||
+|--- |
+|**RECENT PERFECT (-nō) lannō**|
+|I have just Seen|
+|You have just Seen|
+|He/She/It has just Seen|
+|We have just Seen|
+|You have just Seen|
+|They have just Seen|
 
 ||
 |--- |
@@ -234,7 +244,7 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 |I may/will probably See|
 |You may/will probably See|
 |He/She/It may/will probably See|
-|We ma/will probablyy See|
+|We may/will probably See|
 |You may/will probably See|
 |They may/will probably See|
 
@@ -280,15 +290,15 @@ Conjugation in **Verbum** is straight forward but uses a number of derivation mo
 
 ## Additional Conjugational Morphemes
   
-As described in the Language rules, the Imperative (**bī**-) means Let’s or adds an exclamation mark to the sentence to make it a command. So, **bīgan** means _Let’s Go!_ You can add the Temporal Tense (-nū) to get **bīgannū** which would mean _Go Now!_
+As described in the Language rules, the Imperative (**bī**-) means Let's or adds an exclamation mark to the sentence to make it a command. So, **bīgan** means _Let's Go!_ You can add the Temporal Tense (-nū) to get **bīgannū** which would mean _Go Now!_
 
-A note about the verb modifier Can.&nbsp; Can is Potential but also Declarative. So to say I can Go, add the Potential and Declarative to the verb _to Go_: **bībōgan jū.**
+A note about the verb modifier Can.&nbsp; Can is Potential (**bō-**) combined with Declarative (**ni-**). So to say _I can Go_, use **nibōgan jū.**
 
 ## Verb Conjugation Structure
 
 When constructing conjugated words there is a structure to how the morphemes are added to the root verb.&nbsp; The structure looks like this:
 
-{Conjugation}[Exteriors][Interiors][Variations]**Verb Root**][Interiors][Exteriors]{Conjugation}
+[Conjugation] [Exteriors] [Interiors] [Variations] **Verb Root** [Interiors] [Exteriors] [Conjugation]
 
 Remember, the verb has to take on its meaning first before conjugation can take effect. When looking at the Exterior Morphemes, it should be noted that Possessives are ALWAYS the first morpheme so that the possessive is applied to the entire conjugated word.
 
@@ -315,6 +325,6 @@ Verbs have a special case of Interior morpheme called a Variation.&nbsp; They ar
                               
 ## Use of Adjective Morphemes for Verb Definition
 
-Although not as extensive as nouns infixes, verbs can use morphemes to help extend the library of verbs as explained above.&nbsp; Adjective/Adverbial morphemes can be combined to make new meanings when the morpheme is used as a **PREFIX** instead of a suffix. For Example, if we take _to Kill_ (**bān**) and add the Noun/Adjective morpheme [_to Become or be in the State of Being_ (-**śē**), we could interpret this as _to Neutralize_ (**śēbān**). Also, the word would be used in the Verb location of the sentence suggesting this is to be interpreted as a verb with this meaning and not an adverb or adjective. 
+Although not as extensive as nouns infixes, verbs can use morphemes to help extend the library of verbs as explained above.&nbsp; Adjective/Adverbial morphemes can be combined to make new meanings when the morpheme is used as a **PREFIX** instead of a suffix. For Example, if we take _to Kill_ (**bān**) and add the Noun/Adjective morpheme [_to Become_ (**śū-**)], we could interpret this as _to Neutralize_ (**śūbān**). Also, the word would be used in the Verb location of the sentence suggesting this is to be interpreted as a verb with this meaning and not an adverb or adjective. 
 
 
